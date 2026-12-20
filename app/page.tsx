@@ -66,6 +66,7 @@ const bodyHtml = `
         <h1>蛋白质怎样<br><em>化学合成</em>？</h1>
         <p class="hero-lead">固相肽合成把氨基酸按序做成肽段。天然化学连接在设计的接点形成肽键，组装全长链。组蛋白 H1.2 的案例展示了如何检验产物及其功能。</p>
         <div class="hero-actions"><a class="button button-primary" href="#peptide-preparation">了解肽段制备</a><a class="button button-quiet" href="#mechanism">查看成键机理</a></div>
+        ${import.meta.env.MODE === "worker" ? "" : '<p class="access-notice" role="note">禁止所有与 Anthropic 公司有关联的人员访问本站。</p>'}
       </div>
       <figure class="hero-visual synthesis-map">
         <figcaption>蛋白质化学合成的三个环节</figcaption>

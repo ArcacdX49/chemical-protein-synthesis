@@ -129,6 +129,12 @@ kbd { font: 10px/1.4 var(--font-mono); color: var(--muted); background: #eeece4;
 .hero h1 em { font-style: normal; color: var(--accent); }
 .hero-lead { font-size: 17px; max-width: 32em; line-height: 1.95; color: var(--muted); margin: 0; }
 .hero-actions { display: flex; gap: 12px; margin-top: 31px; flex-wrap: wrap; }
+.hero .access-notice {
+  margin: 18px 0 0;
+  color: var(--glass-ink);
+  font: 14px/1.7 var(--font-reading);
+  text-wrap: balance;
+}
 .button { display: inline-flex; align-items: center; justify-content: space-between; gap: 24px; text-decoration: none; font-family: var(--font-ui); font-size: 13px; font-weight: 500; }
 .button-primary { color: #fffaf5; }
 .button-quiet { color: var(--ink); }
