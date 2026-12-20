@@ -1,6 +1,6 @@
 # 蛋白质化学合成 · Chemical Protein Synthesis
 
-[在线完整版与求索](https://chemical-protein-synthesis.arcacdx49.chatgpt.site/) · [查看前端](app/page.tsx) · [查看问答服务](worker/qa.ts)
+[GitHub Pages 在线阅读](https://arcacdx49.github.io/chemical-protein-synthesis/) · [在线完整版与求索](https://chemical-protein-synthesis.arcacdx49.chatgpt.site/) · [查看前端](app/page.tsx) · [查看问答服务](worker/qa.ts)
 
 一个中文学术网站，围绕三个问题组织材料。肽段怎样制备？两段肽如何在水中形成肽键？哪些实验能验证合成产物的结构与功能？
 
