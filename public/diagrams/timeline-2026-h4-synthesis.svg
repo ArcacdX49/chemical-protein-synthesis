@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="449" viewBox="0 0 700 449" role="img" aria-labelledby="title description" xml:lang="zh-CN">
+  <title id="title">糖基化组蛋白 H4 的分段、连接与去硫</title>
+  <desc id="description">第 1 至 37 位的亮氨酸酰肼肽段，与第 38 至 102 位的带糖肽段连接。去硫使接点的半胱氨酸变为丙氨酸，丝氨酸 47 上的糖基保留。</desc>
+  <style>
+    .reading { font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", STSong, SimSun, serif; }
+  </style>
+  <defs>
+    <clipPath id="chain">
+      <rect x="44" width="612" height="14" rx="7"/>
+    </clipPath>
+    <g id="assembled-chain" clip-path="url(#chain)">
+      <path fill="#a7543d" d="M44 0h222v14H44z"/>
+      <path fill="#4b6e68" d="M266 0h390v14H266z"/>
+      <path stroke="#fffaf1" stroke-width="3" d="M266 0v14"/>
+    </g>
+    <g id="glycan">
+      <path d="M0 4v7" stroke="#805812" stroke-width="2"/>
+      <rect x="-6" y="-7" width="12" height="12" rx="2" fill="#e5b44a" stroke="#805812" stroke-width="1.5"/>
+    </g>
+    <linearGradient id="step-glass" x2="0" y2="1">
+      <stop stop-color="#fffdfa"/>
+      <stop offset="1" stop-color="#efe2d6"/>
+    </linearGradient>
+    <g id="step-down">
+      <circle cx="18" cy="18" r="15.5" fill="url(#step-glass)" stroke="#ddccbb" stroke-width="1.4"/>
+      <!-- Lucide ChevronDown, using the site's interaction icon stroke style. -->
+      <path d="m6 9 6 6 6-6" transform="translate(6 6)" fill="none" stroke="#925039" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <rect width="700" height="449" rx="22" fill="#f9f6ef"/>
+  <g class="reading" fill="#352b24">
+    <text x="350" y="40" text-anchor="middle" font-size="27" font-weight="600">两段带指定端基的 H4 肽段</text>
+    <rect x="28" y="59" width="300" height="91" rx="13" fill="#f1dfd5"/>
+    <rect x="372" y="59" width="300" height="91" rx="13" fill="#e1ebe6"/>
+    <g text-anchor="middle">
+      <g font-size="27" font-weight="600">
+        <text x="178" y="97">H4 第 1–37 位</text>
+        <text x="522" y="97">H4 第 38–102 位</text>
+      </g>
+      <g font-size="24">
+        <text x="178" y="130">Leu37 肽酰肼</text>
+        <text x="522" y="130">临时 Cys38、Ser47 带糖</text>
+      </g>
+    </g>
+    <path d="M342 105h16m-8-8v16" fill="none" stroke="#968470" stroke-width="2.4" stroke-linecap="round"/>
+    <use href="#step-down" x="332" y="154"/>
+    <use href="#step-down" x="332" y="290"/>
+    <g font-size="23" fill="#65584a">
+      <text x="377" y="179">天然化学连接</text>
+      <text x="377" y="315">去硫</text>
+    </g>
+    <rect x="28" y="194" width="644" height="92" rx="13" fill="#fffdf8" stroke="#e3d9cb" stroke-width="2"/>
+    <rect x="28" y="330" width="644" height="92" rx="13" fill="#fffdf8" stroke="#e3d9cb" stroke-width="2"/>
+    <use href="#assembled-chain" y="231"/>
+    <use href="#assembled-chain" y="367"/>
+    <use href="#glycan" x="325" y="232"/>
+    <use href="#glycan" x="325" y="368"/>
+    <g font-size="25" text-anchor="middle">
+      <text x="350" y="221" font-weight="600">连接后的全长链</text>
+      <text x="350" y="357" font-weight="600">目标糖基化 H4</text>
+      <text x="350" y="273">接点保留 Cys38<tspan fill="#857460">　·　</tspan>Ser47 保留糖基</text>
+      <text x="350" y="409">接点恢复 Ala38<tspan fill="#857460">　·　</tspan>Ser47 保留糖基</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,460 @@
+{
+  "papers": [
+    {
+      "doi": "10.1002/anie.202107158",
+      "title": "Enabling Cysteine‐Free Native Chemical Ligation at Challenging Junctions with a Ligation Auxiliary Capable of Base Catalysis",
+      "year": "",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8457107/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "fragments": [],
+      "figures": []
+    },
+    {
+      "doi": "10.1002/anie.202509939",
+      "title": "Backbone Protecting Groups for Enhanced Peptide and Protein Synthesis",
+      "year": "2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12338413/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "fragments": [],
+      "figures": []
+    },
+    {
+      "doi": "10.1002/anie.7203760",
+      "title": "Extending Peptide Ligation to Acidic pH and Junctions Comprising Glycosylated and Phosphorylated Amino Acids",
+      "year": "2026",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13821806/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "fragments": [],
+      "figures": []
+    },
+    {
+      "doi": "10.1021/jacs.5c11881",
+      "title": "Cyclic Hydroxylamines for Native Residue-Forming Peptide Ligations: Synthesis of Ubiquitin and Tirzepatide",
+      "year": "2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12464992/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "fragments": [],
+      "figures": []
+    },
+    {
+      "doi": "10.1039/c6sc02162j",
+      "title": "Serine promoted synthesis of peptide thioester-precursor on solid support for native chemical ligation† †Electronic supplementary information (ESI) available: Experimental procedures and analytical data for new compounds. See DOI: 10.1039/c6sc02162j Click here for additional data file.",
+      "year": "2017",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5308276/",
+      "license": "https://creativecommons.org/licenses/by-nc/3.0/",
+      "fragments": [],
+      "figures": []
+    },
+    {
+      "doi": "10.1039/d1sc00731a",
+      "title": "Organoruthenium-catalyzed chemical protein synthesis to elucidate the functions of epigenetic modifications on heterochromatin factors†",
+      "year": "2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8872386/",
+      "license": "https://creativecommons.org/licenses/by-nc/3.0/",
+      "fragments": [],
+      "figures": []
+    },
+    {
+      "doi": "10.1126/sciadv.1500678",
+      "title": "Chemical synthesis of erythropoietin glycoforms for insights into the relationship between glycosylation pattern and bioactivity",
+      "year": "2016",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4730857/",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "fragments": [],
+      "figures": []
+    },
+    {
+      "doi": "10.3762/bjoc.10.118",
+      "title": "Automated solid-phase peptide synthesis to obtain therapeutic peptides",
+      "year": "2014",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4077397/",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "fragments": [],
+      "figures": []
+    },
+    {
+      "doi": "10.1039/d0cc01604g",
+      "title": "N-Terminal speciation for native chemical ligation",
+      "year": "2020",
+      "url": "https://pdfs.semanticscholar.org/68b0/a57dca25fe443da7fd79bacef1aa9387c885.pdf",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "fragments": [],
+      "figures": []
+    },
+    {
+      "aliases": [
+        "merrifield",
+        "梅里菲尔德",
+        "梅里费尔德"
+      ],
+      "doi": "10.1021/ja00897a025",
+      "title": "Solid Phase Peptide Synthesis. I. The Synthesis of a Tetrapeptide",
+      "year": "1963",
+      "url": "https://doi.org/10.1021/ja00897a025",
+      "license": "",
+      "fragments": [
+        {
+          "section": "原理与四肽示范 · 期刊第 2149 页",
+          "anchor": "",
+          "page": 1,
+          "text": "Merrifield 把生长中的肽共价固定在不溶性树脂上，加入带保护基的氨基酸。过滤和洗涤可移除游离试剂、副产物，树脂上的肽继续参加反应。这篇论文用四肽验证方法。",
+          "keywords": "Merrifield 1963 tetrapeptide SPPS solid phase peptide synthesis resin advantages",
+          "quote": false
+        },
+        {
+          "section": "延链循环 · 期刊第 2151 页",
+          "anchor": "",
+          "page": 3,
+          "text": "一个延链循环使肽链多一个残基。周期性开放链端氨基，再次偶联受保护氨基酸。原始论文采用苄氧羰基体系，后来的 Fmoc 固相合成保留了固载、脱保护、偶联、洗涤和切离的基本逻辑。",
+          "keywords": "Merrifield 1963 resin cycle deprotection coupling iterative solid phase cleavage",
+          "quote": false
+        },
+        {
+          "section": "切离、纯化和分析 · 期刊第 2153 页",
+          "anchor": "",
+          "page": 5,
+          "text": "从聚合物上切离的四肽用离子交换色谱纯化。作者用酸水解后各氨基酸的组成分析检查产物，区分树脂负载阶段的链增长与切离后的分离收率。",
+          "keywords": "Merrifield 1963 release cleavage ion exchange chromatography purity yield identification tetrapeptide",
+          "quote": false
+        }
+      ],
+      "figures": [
+        {
+          "label": "Fig. 2 · PDF 第 5 页",
+          "anchor": "",
+          "caption": "tetrapeptide ion exchange chromatography fraction purity Merrifield 1963",
+          "sourceUrl": "https://pubs.acs.org/doi/10.1021/ja00897a025",
+          "hint": "四肽离子交换分离结果"
+        }
+      ]
+    },
+    {
+      "aliases": [
+        "yan and dawson",
+        "yan dawson",
+        "颜",
+        "丙氨酸接点"
+      ],
+      "doi": "10.1021/ja003265m",
+      "title": "Synthesis of Peptides and Proteins without Cysteine Residues by Native Chemical Ligation Combined with Desulfurization",
+      "year": "2001",
+      "url": "https://doi.org/10.1021/ja003265m",
+      "license": "",
+      "fragments": [
+        {
+          "section": "Abstract · 期刊第 526 页",
+          "anchor": "",
+          "page": 1,
+          "text": "在目标序列的丙氨酸接点临时引入半胱氨酸。半胱氨酸承担经典天然化学连接所需的反应性。全长连接产物经去硫后，该位恢复丙氨酸，因而最终产物的接点可以是丙氨酸。",
+          "keywords": "Yan Dawson 2001 NCL desulfurization alanine cysteine junction scope",
+          "quote": false
+        },
+        {
+          "section": "产物鉴定 · 期刊第 528 页",
+          "anchor": "",
+          "page": 3,
+          "text": "去硫的结构意义是去掉临时半胱氨酸的侧链硫，保留连接已形成的主链酰胺键。论文比较连接后半胱氨酸形式和去硫后目标结构，通过色谱、质谱和氨基酸分析确认转化。",
+          "keywords": "Yan Dawson 2001 desulfurization analytical validation chromatography mass spectrometry amino acid analysis",
+          "quote": false
+        },
+        {
+          "section": "适用范围 · 期刊第 526 页",
+          "anchor": "",
+          "page": 1,
+          "text": "这项工作确立的是丙氨酸接点的路线。设计需保留天然半胱氨酸的蛋白时，要评估去硫选择性和内位残基保护。不能仅凭此研究就认定任意残基都可作为接点。",
+          "keywords": "scope limitation 2001 desulfurization alanine native cysteine thiol protein ligation",
+          "quote": false
+        }
+      ],
+      "figures": []
+    },
+    {
+      "aliases": [
+        "johnson",
+        "约翰逊"
+      ],
+      "doi": "10.1021/ja058344i",
+      "title": "Insights into the Mechanism and Catalysis of the Native Chemical Ligation Reaction",
+      "year": "2006",
+      "url": "https://doi.org/10.1021/ja058344i",
+      "license": "",
+      "fragments": [
+        {
+          "section": "Fig. 1 · 期刊第 6641 页",
+          "anchor": "",
+          "page": 2,
+          "text": "作者把反应分成添加剂参与的硫酯交换、N 端半胱氨酸捕获供体以及硫到氮的分子内酰基迁移。肽段连接形成主链酰胺而保留侧链硫醇。",
+          "keywords": "Johnson Kent 2006 NCL mechanism catalysis thiol thioester exchange capture acyl shift",
+          "quote": false
+        },
+        {
+          "section": "Fig. 5–6 · 期刊第 6643 页",
+          "anchor": "",
+          "page": 4,
+          "text": "单独测量的交换速率与整个连接并不等价。MESNA 能与原肽硫酯广泛交换，但其生成的硫酯对后续半胱氨酸捕获并不有利。作者用预制肽硫酯对比后续连接，把交换行为与离去基效应分开检验。",
+          "keywords": "Johnson Kent 2006 mpaa mesna comparative ligation thiol exchange leaving group kinetics rate",
+          "quote": false
+        },
+        {
+          "section": "催化机理讨论 · 期刊第 6645 页",
+          "anchor": "",
+          "page": 6,
+          "text": "芳基硫醇之所以有用，与它能交换进入肽硫酯以及生成的芳硫基较易离去都有关。MPAA 在作者比较的体系里兼顾两者。控制速率的步骤随硫醇与肽硫酯结构改变。",
+          "keywords": "Johnson Kent 2006 catalytic leaving group mpaa aryl alkyl thiol thiolate rate limiting",
+          "quote": false
+        }
+      ],
+      "figures": [
+        {
+          "label": "Fig. 1 · PDF 第 2 页",
+          "anchor": "",
+          "caption": "NCL mechanism acyl transfer catalysis capture ligation"
+        },
+        {
+          "label": "Fig. 2–3 · PDF 第 3 页",
+          "anchor": "",
+          "caption": "thiol additives ligation kinetics thiol acidity"
+        },
+        {
+          "label": "Fig. 5–6 · PDF 第 4 页",
+          "anchor": "",
+          "caption": "thiol exchange MPAA MESNA preformed thioester rate"
+        }
+      ]
+    },
+    {
+      "aliases": [
+        "fang",
+        "方革民"
+      ],
+      "doi": "10.1002/anie.201100996",
+      "title": "Protein Chemical Synthesis by Ligation of Peptide Hydrazides",
+      "year": "2011",
+      "url": "https://doi.org/10.1002/anie.201100996",
+      "license": "",
+      "fragments": [
+        {
+          "section": "Scheme 1 · 期刊第 7645 页",
+          "anchor": "",
+          "page": 1,
+          "text": "肽酰肼可存放在肽段羧端，且在经典连接条件下保持潜伏。需要使用该接点时，可把它转成参与 NCL 的肽硫酯。因此一段肽可以保留当前不用的另一端。",
+          "keywords": "Fang 2011 hydrazide thioester stable soluble sequential ligation Fmoc latent",
+          "quote": false
+        },
+        {
+          "section": "Fig. 1 · 期刊第 7646 页",
+          "anchor": "",
+          "page": 2,
+          "text": "作者用色谱和质谱跟踪活化及连接。酸性阶段亚硝酸盐使肽酰肼转为肽酰基叠氮化物，调整酸碱度并加入芳硫醇后形成肽硫酯。参与经典 NCL 的酰基供体是这个硫酯。",
+          "keywords": "Fang 2011 nitrite azide acyl azide thioester intermediate acidic mpaa mechanism hydrazide peptide",
+          "quote": false
+        },
+        {
+          "section": "潜伏端基与半合成 · 期刊第 7648 页",
+          "anchor": "",
+          "page": 4,
+          "text": "与已经活化的硫酯相比，肽或蛋白酰肼端基易保存。它在当前连接中不参与交换，有利于控制后续组装顺序。论文也展示了借助重组片段制备的蛋白质半合成案例。",
+          "keywords": "Fang 2011 latent thioester segment assembly semisynthesis expressed protein hydrazide stability",
+          "quote": false
+        }
+      ],
+      "figures": [
+        {
+          "label": "Scheme 1 · PDF 第 1 页",
+          "anchor": "",
+          "caption": "Fang 2011 peptide hydrazide ligation diagram strategy"
+        },
+        {
+          "label": "Fig. 1 · PDF 第 2 页",
+          "anchor": "",
+          "caption": "Fang 2011 chromatographic traces hydrazide acyl azide thioester intermediate mechanism"
+        }
+      ]
+    },
+    {
+      "aliases": [
+        "ferrazzano"
+      ],
+      "doi": "10.1039/d1gc04387k",
+      "title": "Sustainability in peptide chemistry: current synthesis and purification technologies and future challenges",
+      "year": "2022",
+      "url": "https://pubs.rsc.org/en/content/articlepdf/2022/gc/d1gc04387k",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "fragments": [],
+      "figures": []
+    },
+    {
+      "aliases": [
+        "铁氰化钾",
+        "中性水相"
+      ],
+      "doi": "10.1038/s44160-026-01121-5",
+      "title": "Ferricyanide-mediated direct ligation of peptide hydrazides in neutral water",
+      "year": "2026",
+      "url": "https://www.nature.com/articles/s44160-026-01121-5",
+      "license": "",
+      "fragments": [
+        {
+          "section": "Fig. 1 · 期刊第 1725 页",
+          "anchor": "",
+          "page": 2,
+          "text": "论文所称直接连接指活化与肽段连接能在同一中性水相内完成，无需为两阶段切换酸碱度或分离中间体。图 1 把它与早期的酸性亚硝酸盐活化路线并列比较。",
+          "keywords": "Han Zhu 2026 July ferricyanide neutral hydrazide direct method intermediate no isolation",
+          "quote": false
+        },
+        {
+          "section": "Results · 机理实验 · 期刊第 1726 页",
+          "anchor": "",
+          "page": 3,
+          "text": "作者用液相色谱和质谱观察到酰基吡唑。加入 MPAA 和 TCEP 后，检测到由它转化而来的肽硫酯。论文的路径仍包含肽硫酯，硫酯在同一体系中生成并参与后续连接。此前的酰基二氮烯由作者提出，证据等级与检出的产物不同。",
+          "keywords": "Han Zhu July 2026 ferricyanide neutral hydrazide thiol-free acyl pyrazole diazene thioester intermediate detection mpaa tcep",
+          "quote": false
+        },
+        {
+          "section": "Fig. 2c–d · 期刊第 1727 页",
+          "anchor": "",
+          "page": 4,
+          "text": "图 2c 是中间体的监测数据，其中色谱峰和质谱支持酰基吡唑及肽硫酯的归属。图 2d 表示论文提出的路径。作者把铁氰化物氧化中间体指认为可能的酰基二氮烯，随后吡唑捕获，芳硫醇把酰基吡唑转为硫酯。",
+          "keywords": "Han Zhu July 2026 figure fig2 mass spectra LCMS MPAA thiol thiolysis thioester pyrazole acyl diazene mechanism",
+          "quote": false
+        },
+        {
+          "section": "Fig. 5 · 期刊第 1730 页",
+          "anchor": "",
+          "page": 7,
+          "text": "组蛋白 H4 案例比较经位点修饰的样品与对照。图 5 把合成路线、色谱和质谱、核小体重构、热稳定性实验与冷冻电镜结构放在一起。小图给出糖修饰附近的密度，用于定位修饰。本案例须与 H1.2 的凝胶迁移实验区分。",
+          "keywords": "Han 2026 histone H4 glycosylation GlcNAc nucleosome hplc mass verification thermal stability cryo em density",
+          "quote": false
+        }
+      ],
+      "figures": [
+        {
+          "label": "Fig. 1 · PDF 第 2 页",
+          "anchor": "",
+          "caption": "ferricyanide hydrazide neutral comparative workflow",
+          "sourceUrl": "https://www.nature.com/articles/s44160-026-01121-5/figures/1",
+          "hint": "肽酰肼连接路线对照"
+        },
+        {
+          "label": "Fig. 2 · PDF 第 4 页",
+          "anchor": "",
+          "caption": "mechanism ferricyanide neutral mpaa acyl pyrazole thioester intermediate LCMS proposed",
+          "sourceUrl": "https://www.nature.com/articles/s44160-026-01121-5/figures/2",
+          "hint": "中性水相连接的中间体证据"
+        },
+        {
+          "label": "Fig. 5 · PDF 第 7 页",
+          "anchor": "",
+          "caption": "histone H4 glycosylation nucleosome thermal stability cryo em density",
+          "sourceUrl": "https://www.nature.com/articles/s44160-026-01121-5/figures/5",
+          "hint": "H4 糖基化与核小体证据"
+        }
+      ]
+    },
+    {
+      "aliases": [
+        "hartrampf"
+      ],
+      "doi": "10.1126/science.abb2491",
+      "title": "Synthesis of proteins by automated flow chemistry",
+      "year": "2020",
+      "url": "https://hdl.handle.net/1721.1/128762",
+      "license": "",
+      "fragments": [
+        {
+          "section": "MIT 存档稿 · Fig. 1",
+          "anchor": "",
+          "page": 5,
+          "text": "自动流动肽合成仍基于固相循环。泵、阀、温控和树脂反应器使注入、洗涤和延链按程序进行，并可跟踪循环信号。原图的设备与流程来自 MIT 存档稿，版本是作者提交稿。",
+          "keywords": "Hartrampf 2020 flow AFPS automated SPPS apparatus instrument resin monitoring workflow",
+          "quote": false
+        },
+        {
+          "section": "MIT 存档稿 · 纯化与折叠",
+          "anchor": "",
+          "page": 9,
+          "text": "作者展示直接延长至 164 个残基的肽链。固相延链交付的是粗肽链，还要分离所需产物并安排折叠。论文用相应的结构和功能实验验证所得单结构域蛋白。",
+          "keywords": "Hartrampf 2020 AFPS flow 164 chain purification folding yield single domain",
+          "quote": false
+        }
+      ],
+      "figures": [
+        {
+          "label": "Fig. 1 · PDF 第 5 页",
+          "anchor": "",
+          "caption": "Hartrampf 2020 automated AFPS flow apparatus control peptide synthesis",
+          "hint": "自动流动固相肽合成设备与流程"
+        }
+      ]
+    },
+    {
+      "aliases": [
+        "agouridas"
+      ],
+      "doi": "10.1021/acs.chemrev.8b00712",
+      "title": "Native Chemical Ligation and Extended Methods: Mechanisms, Catalysis, Scope, and Limitations",
+      "year": "2019",
+      "url": "https://doi.org/10.1021/acs.chemrev.8b00712",
+      "license": "",
+      "fragments": [
+        {
+          "section": "早期水相反应 · 期刊第 7332 页",
+          "anchor": "",
+          "page": 5,
+          "text": "早期模型实验显示半胱氨酸可在水相中捕获氨基酸硫酯。侧链硫参与捕获，近邻氨基接收酰基，最终形成二肽。该模型说明经典 NCL 的两个反应位点如何在同一残基上协同。",
+          "keywords": "Agouridas 2019 Wieland 1953 NCL early aqueous thioester cysteine history acyl shift",
+          "quote": false
+        },
+        {
+          "section": "2.2.3.2 · 肽硫酯制备 · 期刊第 7344 页",
+          "anchor": "",
+          "page": 17,
+          "text": "肽段羧端能在合成设计中加入可活化的连接臂或硫酯前体。树脂策略、链端保护和最终活化步骤要相容。常规 Fmoc 脱保护条件与普通肽硫酯的相容性是设计问题之一。",
+          "keywords": "Agouridas 2019 Fmoc Boc peptide C-terminal thioester linker donor synthesis",
+          "quote": false
+        },
+        {
+          "section": "2.3.1 · 潜伏硫酯 · 期刊第 7346 页",
+          "anchor": "",
+          "page": 19,
+          "text": "潜伏端基在当前连接条件下保持，待需要延长时活化成硫酯。肽酰肼是其中一类，因此肽链设计可以区分当前要反应的接点与后续接点。",
+          "keywords": "Agouridas 2019 latent hydrazide thioester activation assembly ligation N-to-C",
+          "quote": false
+        },
+        {
+          "section": "4.1 · 位点及化学选择性 · 期刊第 7361 页",
+          "anchor": "",
+          "page": 34,
+          "text": "经典连接的选择性与 N 端半胱氨酸同时具有侧链硫醇和邻近游离氨基有关。肽内部硫醇能参加可逆交换，但缺少同样可用的邻近端氨基捕捉并锁定酰基。",
+          "keywords": "Agouridas 2019 1994 Dawson mechanism NCL selectivity internal cysteine amine",
+          "quote": false
+        },
+        {
+          "section": "4.3 · 动力学与亲核催化 · 期刊第 7363 页",
+          "anchor": "",
+          "page": 36,
+          "text": "综述图 33 的数据来自 Hupe 和 Jencks 的模型底物。曲线斜率改变与四面体中间体形成和分解的相对速率变化相容。这是模型反应的动力学解释，实际肽段还受序列等因素影响。",
+          "keywords": "Agouridas 2019 Hupe Jencks bronsted tetrahedral intermediate rate limiting model thiol thioester",
+          "quote": false
+        },
+        {
+          "section": "4.5 · 酰基迁移 · 期刊第 7373 页",
+          "anchor": "",
+          "page": 46,
+          "text": "N 端半胱氨酸的氨基对被捕获的硫酯酰基进行分子内进攻，酰基由硫转移到氮，生成稳定的主链酰胺键，侧链硫醇重新释放。",
+          "keywords": "Agouridas 2019 rearrangement thiol acyl shift five member ring S to N peptide bond",
+          "quote": false
+        },
+        {
+          "section": "7.2.1 · 去硫与连接范围 · 期刊第 7400 页",
+          "anchor": "",
+          "page": 73,
+          "text": "连接和去硫是不同步骤。半胱氨酸作为接点参与连接后，可用适当的去硫方案恢复目标残基。路线设计还应评估对其他含硫位点的选择性与保护。",
+          "keywords": "Agouridas 2019 native junction scope desulfurization alanine selective cysteine",
+          "quote": false
+        }
+      ],
+      "figures": []
+    }
+  ]
+}
